@@ -15,7 +15,8 @@ Technology	Copiers	Sharp Wireless Fax, High-Speed	2832.96	8	0	311.52	903.04	Crit
 Technology	Phones	Samsung Smart Phone, with Caller ID	2862.675	5	0.1	763.275	897.35	Critical
 Furniture	Chairs	Novimex Executive Leather Armchair, Adjustable	1822.08	4	0	564.84	894.77	Critical
 Furniture	Tables	Chromcraft Conference Table, Fully Assembled	5244.84	6	0	996.48	878.38	High
-Office Supplies	Binders	Fellowes PB500 Electric Punch Plastic Comb Binding Machine with Manual Bind	5083.96	5	0.2	1906.485	867.69	Low
+Office Supplies	Binders	Fellowes PB500 Electric Punch Plastic Comb Binding Machine with Manual Bind	5083.96	5	0.2	1906.485	867.69	
+
 <img width="1627" height="241" alt="image" src="https://github.com/user-attachments/assets/2b366d85-a80b-46d6-b984-7938408ee46d" />
 
 
@@ -33,6 +34,8 @@ Yes	MX-2013-131247	LATAM
 Yes	ID-2011-20975	APAC
 Yes	IN-2014-58460	APAC
 Yes	ES-2011-3028321	EU
+
+
 <img width="345" height="241" alt="image" src="https://github.com/user-attachments/assets/99165a70-4f55-4c95-8a61-e86d38f0b128" />
 
 3. People Table
@@ -49,6 +52,7 @@ Larry Hughes	AMEA
 Nicole Hansen	Canada
 Giulietta Dortch	Caribbean
 Nora Preis	Central Asia
+
 <img width="275" height="241" alt="image" src="https://github.com/user-attachments/assets/dc69f86f-858b-4eac-9396-97c92f3af2e4" />
 
 Problem Statements Solved with Steps
